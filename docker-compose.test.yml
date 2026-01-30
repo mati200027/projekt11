@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  web:
+    build: .
+    container_name: projekt11-test
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_ENV=TESTOWE
+      - DB_HOST=redis-test
+      - PORT=3000
+    depends_on:
+      - redis-test
+
+  redis-test:
+    image: redis:alpine
+    container_name: redis-test

@@ -1,0 +1,13 @@
+{
+  "name": "projekt11",
+  "version": "1.0.0",
+  "description": "Lab 11 - wydzielenie srodowisk test i prod + CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node -c app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
